@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0a0a0f;
+  color: #e2e8f0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #12121a; }
+::-webkit-scrollbar-thumb { background: #4361ee; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #00f0ff; }
+
+/* Neon glow utilities */
+.neon-btn-cyan {
+  box-shadow: 0 0 5px #00f0ff, 0 0 15px rgba(0, 240, 255, 0.3);
+  transition: all 0.3s ease;
+}
+.neon-btn-cyan:hover {
+  box-shadow: 0 0 10px #00f0ff, 0 0 30px rgba(0, 240, 255, 0.5), 0 0 50px rgba(0, 240, 255, 0.2);
+  transform: translateY(-1px);
+}
+
+.neon-btn-purple {
+  box-shadow: 0 0 5px #b026ff, 0 0 15px rgba(176, 38, 255, 0.3);
+  transition: all 0.3s ease;
+}
+.neon-btn-purple:hover {
+  box-shadow: 0 0 10px #b026ff, 0 0 30px rgba(176, 38, 255, 0.5), 0 0 50px rgba(176, 38, 255, 0.2);
+  transform: translateY(-1px);
+}
+
+.neon-btn-pink {
+  box-shadow: 0 0 5px #ff2d95, 0 0 15px rgba(255, 45, 149, 0.3);
+  transition: all 0.3s ease;
+}
+.neon-btn-pink:hover {
+  box-shadow: 0 0 10px #ff2d95, 0 0 30px rgba(255, 45, 149, 0.5), 0 0 50px rgba(255, 45, 149, 0.2);
+  transform: translateY(-1px);
+}
+
+.neon-btn-green {
+  box-shadow: 0 0 5px #39ff14, 0 0 15px rgba(57, 255, 20, 0.3);
+  transition: all 0.3s ease;
+}
+.neon-btn-green:hover {
+  box-shadow: 0 0 10px #39ff14, 0 0 30px rgba(57, 255, 20, 0.5), 0 0 50px rgba(57, 255, 20, 0.2);
+  transform: translateY(-1px);
+}
+
+.neon-btn-blue {
+  box-shadow: 0 0 5px #4361ee, 0 0 15px rgba(67, 97, 238, 0.3);
+  transition: all 0.3s ease;
+}
+.neon-btn-blue:hover {
+  box-shadow: 0 0 10px #4361ee, 0 0 30px rgba(67, 97, 238, 0.5), 0 0 50px rgba(67, 97, 238, 0.2);
+  transform: translateY(-1px);
+}
+
+.neon-card {
+  border: 1px solid rgba(67, 97, 238, 0.2);
+  transition: all 0.3s ease;
+}
+.neon-card:hover {
+  border-color: rgba(0, 240, 255, 0.4);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.1);
+}
+
+.neon-input {
+  transition: all 0.3s ease;
+}
+.neon-input:focus {
+  box-shadow: 0 0 5px rgba(0, 240, 255, 0.3), 0 0 15px rgba(0, 240, 255, 0.1);
+  border-color: #00f0ff;
+}
+
+/* Fade transition for page content */
+.page-enter {
+  animation: fadeInUp 0.4s ease-out forwards;
+}
+
+/* Table row hover glow */
+.table-row-glow:hover {
+  background: rgba(67, 97, 238, 0.08);
+  transition: background 0.2s ease;
+}
